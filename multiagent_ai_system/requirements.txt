@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+langgraph
+langchain
+langchain-groq
+langchain-google-genai
+duckduckgo-search>=5.0.0
+python-dotenv
+requests
